@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Attic Showdown</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="Man vs. squirrel, no mercy in the rafters. A fighting game for one or two players, right in the browser."
+    />
+    <meta name="theme-color" content="#140d14" />
+    <meta property="og:title" content="Attic Showdown" />
+    <meta property="og:description" content="Man vs. squirrel, no mercy in the rafters." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://cveenstra.github.io/attic-showdown/art/card.png" />
+    <link rel="icon" type="image/png" href="art/icon.png" />
+    <link rel="preload" href="fonts/jersey-10.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body>
+    <main class="room">
+      <div class="play" id="play">
+        <div class="hud" id="hud"></div>
+        <canvas
+          id="picture"
+          width="800"
+          height="450"
+          role="img"
+          aria-label="A moonlit attic. The homeowner in a trench coat faces a giant squirrel."
+        ></canvas>
+        <div class="pad" id="pad"></div>
+        <div class="screen" id="screen"><p class="wait">Climbing the ladder…</p></div>
+      </div>
+      <p class="read" id="news" aria-live="polite"></p>
+      <noscript>This game needs JavaScript.</noscript>
+    </main>
+  </body>
+</html>

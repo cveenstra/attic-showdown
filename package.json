@@ -1,0 +1,27 @@
+{
+  "name": "attic-showdown",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Man vs. squirrel. A fighting game for one or two players in the browser.",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "art": "node art/build.mjs",
+    "check:art": "node art/build.mjs --check",
+    "test": "node --test test/*.test.mjs",
+    "check:screens": "node tools/screens.mjs",
+    "check:play": "node tools/play.mjs",
+    "check:guards": "node tools/guards.mjs",
+    "check:format": "prettier --check .",
+    "format": "prettier --write ."
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@fontsource/jersey-10": "^5.3.1",
+    "@fontsource/jersey-15": "^5.3.1",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3"
+  }
+}
